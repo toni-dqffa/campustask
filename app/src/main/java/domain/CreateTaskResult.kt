@@ -1,0 +1,6 @@
+package domain
+
+sealed interface CreateTaskResult {
+    data class Success(val task: Task) : CreateTaskResult
+    data class Invalid(val errorMessage: String) : CreateTaskResult
+}
